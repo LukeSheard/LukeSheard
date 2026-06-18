@@ -1,7 +1,7 @@
 # Hi, I'm Luke 👋
 
-Software engineer at [Vercel](https://vercel.com), based in London, UK.
-I work mostly in TypeScript on frontend tooling and developer experience.
+Engineer at [Vercel](https://vercel.com), based in London, UK.
+I work on our Compute Platform — running the Sandboxes team and the infrastructure that powers builds, sandboxes and functions on Vercel.
 
 🌐 **[luke.ps](https://luke.ps)** &nbsp;·&nbsp; 💼 [LinkedIn](https://linkedin.com/in/lukeps) &nbsp;·&nbsp; 𝕏 [@LukePS](https://x.com/LukePS)
 
