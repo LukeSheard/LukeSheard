@@ -3,7 +3,7 @@
 Software engineer at [Vercel](https://vercel.com), based in London, UK.
 I work mostly in TypeScript on frontend tooling and developer experience.
 
-🌐 **[luke.ps](https://luke.ps)** &nbsp;·&nbsp; 💼 [LinkedIn](https://linkedin.com/in/lukeps) &nbsp;·&nbsp; 🦋 [@SheardLuke](https://twitter.com/SheardLuke)
+🌐 **[luke.ps](https://luke.ps)** &nbsp;·&nbsp; 💼 [LinkedIn](https://linkedin.com/in/lukeps) &nbsp;·&nbsp; 𝕏 [@LukePS](https://x.com/LukePS)
 
 ### Featured work
 
